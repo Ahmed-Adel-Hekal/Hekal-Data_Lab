@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+
+# Secrets & local env
+.env
+*.key
+*.pem
+
+# Model weights & huge local artifacts
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+hf_cache/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
